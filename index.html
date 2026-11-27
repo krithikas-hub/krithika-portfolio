@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krithika S — B.Tech IT Student & Developer</title>
+<meta name="description" content="Portfolio of Krithika S, B.Tech Information Technology student and web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="glow"></div>
+
+<nav id="navbar">
+  <div class="container nav-container">
+    <a href="#home" class="logo">Krithika<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-primary btn-sm nav-resume" data-open-resume><i class="fas fa-file-lines"></i> Resume</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light or dark theme"><i class="fas fa-moon"></i></button>
+      <button class="icon-btn menu-toggle" id="menuBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hello reveal"><i></i> Open to internships &amp; collaborations</div>
+        <h1 class="reveal">Hi, I'm <em>Krithika</em> — I build things for the web.</h1>
+        <div class="typed-line reveal">I'm a <b id="typed"></b><span class="caret"></span></div>
+        <p class="lead reveal">B.Tech Information Technology student who enjoys turning ideas into complete, well-designed software — from the first sketch to the final deliverable.</p>
+        <div class="hero-btns reveal">
+          <a href="#projects" class="btn btn-primary">View my work <i class="fas fa-arrow-right"></i></a>
+          <button class="btn btn-ghost" data-open-resume><i class="fas fa-file-lines"></i> Open resume</button>
+        </div>
+      </div>
+      <div class="reveal" style="position:relative">
+        <div class="code-card" id="tilt">
+          <div class="code-top"><i></i><i></i><i></i><span>krithika.js</span></div>
+<div class="code-body"><span class="k">const</span> <span class="f">krithika</span> = {
+  role:     <span class="s">"B.Tech IT Student"</span>,
+  based:    <span class="s">"Tirunelveli, Tamil Nadu"</span>,
+  loves:    [<span class="s">"Web Dev"</span>, <span class="s">"Problem Solving"</span>],
+  stack:    [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"MongoDB"</span>],
+  teamwork: <span class="n">true</span>,
+  learning: <span class="s">"something new daily"</span>
+};
+
+<span class="c">// let's build something together →</span>
+<span class="f">krithika</span>.<span class="f">sayHello</span>();</div>
+          <div class="chip-float c1"><i class="fas fa-code"></i> Full-stack projects</div>
+          <div class="chip-float c2"><i class="fas fa-certificate"></i> Always certifying</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="eyebrow reveal">About me</div>
+        <h2 class="section-title reveal">Curious mind, <em>clean</em> code.</h2>
+        <p class="reveal">Hello! I'm <strong>Krithika S</strong>, a B.Tech Information Technology student with a strong interest in software and web development. I enjoy learning new technologies, solving problems, and building solutions that people can actually use.</p>
+        <p class="reveal">I like owning a project end-to-end — planning the idea, designing the interface, wiring up the backend and polishing the final delivery. I work just as comfortably on my own as I do in a team with classmates.</p>
+        <div class="stats reveal">
+          <div class="stat"><b id="projCount" data-count="5">0</b><span>Projects</span></div>
+          <div class="stat"><b id="certCount" data-count="0">0</b><span>Certificates</span></div>
+          <div class="stat"><b data-count="10">0</b><span>Technologies</span></div>
+        </div>
+      </div>
+      <div class="focus-list">
+        <div class="focus reveal"><div class="ic"><i class="fas fa-laptop-code"></i></div><div><h4>Web Development</h4><p>Responsive, accessible interfaces with React and modern CSS.</p></div></div>
+        <div class="focus reveal"><div class="ic"><i class="fas fa-database"></i></div><div><h4>Databases &amp; Backend</h4><p>REST APIs with Node.js &amp; Express, data stored in MongoDB.</p></div></div>
+        <div class="focus reveal"><div class="ic"><i class="fas fa-puzzle-piece"></i></div><div><h4>Problem Solving</h4><p>Programming fundamentals in C, C++ and Java.</p></div></div>
+        <div class="focus reveal"><div class="ic"><i class="fas fa-people-group"></i></div><div><h4>Teamwork</h4><p>Comfortable collaborating on group deliverables and reviews.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <div class="container">
+    <div class="eyebrow reveal">Toolkit</div>
+    <h2 class="section-title reveal">What I <em>work with</em></h2>
+    <p class="section-sub reveal">The languages and tools I use to bring projects to life.</p>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>Languages</h3><div class="pills">
+        <span class="pill"><i class="fas fa-c"></i>C</span><span class="pill"><i class="fas fa-code"></i>C++</span><span class="pill"><i class="fab fa-java"></i>Java</span><span class="pill"><i class="fab fa-js"></i>JavaScript</span></div></div>
+      <div class="skill-group reveal"><h3>Frontend</h3><div class="pills">
+        <span class="pill"><i class="fab fa-html5"></i>HTML5</span><span class="pill"><i class="fab fa-css3-alt"></i>CSS3</span><span class="pill"><i class="fab fa-react"></i>React</span></div></div>
+      <div class="skill-group reveal"><h3>Backend &amp; Data</h3><div class="pills">
+        <span class="pill"><i class="fab fa-node-js"></i>Node.js</span><span class="pill"><i class="fas fa-server"></i>Express</span><span class="pill"><i class="fas fa-leaf"></i>MongoDB</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="eyebrow reveal">Selected work</div>
+    <h2 class="section-title reveal">Things I've <em>built</em></h2>
+    <p class="section-sub reveal">A mix of full-stack apps and ideas that solve real problems.</p>
+    <div class="filters reveal" id="projectFilters"></div>
+    <div class="projects-grid" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="certs">
+  <div class="container">
+    <div class="eyebrow reveal">Achievements</div>
+    <h2 class="section-title reveal">Certificates &amp; <em>learning</em></h2>
+    <p class="section-sub reveal">Organised by what they are for — tap any certificate to view it full-size or open the original PDF.</p>
+    <div class="cert-jump reveal" id="certJump"></div>
+    <div id="certGroups"></div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="container">
+    <div class="resume-wrap">
+      <button class="paper-btn reveal" data-open-resume aria-label="Open my resume">
+        <div class="paper">
+          <h5>Krithika S</h5><div class="sub">B.Tech Information Technology</div>
+          <div class="hd"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:70%"></div>
+          <div class="hd"></div><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:60%"></div>
+          <div class="hd"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:50%"></div>
+          <div class="hd"></div><div class="ln" style="width:75%"></div><div class="ln" style="width:88%"></div>
+        </div>
+      </button>
+      <div class="resume-text">
+        <div class="eyebrow reveal">Resume</div>
+        <h2 class="section-title reveal">The <em>short</em> version.</h2>
+        <p class="reveal">Everything about my education, skills and projects on one page. Click the resume to read it right here, or download a copy.</p>
+        <ul class="reveal">
+          <li><i class="fas fa-graduation-cap"></i> Education &amp; academics</li>
+          <li><i class="fas fa-code-branch"></i> Projects &amp; technical skills</li>
+          <li><i class="fas fa-award"></i> Certifications</li>
+        </ul>
+        <div class="hero-btns reveal">
+          <button class="btn btn-primary" data-open-resume><i class="fas fa-eye"></i> View resume</button>
+          <a class="btn btn-ghost" href="resume.pdf" download="Krithika_S_Resume.pdf"><i class="fas fa-download"></i> Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="skills">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="eyebrow reveal">Contact</div>
+        <h2 class="section-title reveal">Let's <em>talk.</em></h2>
+        <p class="reveal" style="color:var(--muted)">Have an opportunity, a project idea, or just want to say hello? Drop me a message — I'd love to hear from you.</p>
+        <div class="contact-list">
+          <div class="c-item reveal"><div class="ic"><i class="fas fa-envelope"></i></div><div><small>Email</small><span id="emailText"></span></div><button class="icon-btn" id="copyEmail" aria-label="Copy email"><i class="far fa-copy"></i></button></div>
+          <div class="c-item reveal"><div class="ic"><i class="fas fa-location-dot"></i></div><div><small>Location</small><span>Tirunelveli, Tamil Nadu</span></div></div>
+        </div>
+        <div class="socials reveal" id="socials"></div>
+      </div>
+      <form id="contactForm" class="reveal">
+        <div class="field"><input id="fname" placeholder=" " required><label for="fname">Your name</label></div>
+        <div class="field"><input id="femail" type="email" placeholder=" " required><label for="femail">Your email</label></div>
+        <div class="field"><input id="fsubject" placeholder=" " required><label for="fsubject">Subject</label></div>
+        <div class="field"><textarea id="fmsg" rows="5" placeholder=" " required></textarea><label for="fmsg">Your message</label></div>
+        <button class="btn btn-primary" type="submit">Send message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <span>© <span id="yr"></span> Krithika S. Designed &amp; built by me.</span>
+    <a href="#home">Back to top <i class="fas fa-arrow-up"></i></a>
+  </div>
+</footer>
+
+<!-- Resume modal -->
+<div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-label="Resume">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3><i class="fas fa-file-lines" style="color:var(--accent)"></i>&nbsp; Resume — Krithika S</h3>
+      <a class="btn btn-ghost btn-sm" href="resume.pdf" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> New tab</a>
+      <a class="btn btn-primary btn-sm" href="resume.pdf" download="Krithika_S_Resume.pdf"><i class="fas fa-download"></i> Download</a>
+      <button class="icon-btn" data-close aria-label="Close"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="modal-body" id="resumeBody"></div>
+  </div>
+</div>
+
+<!-- Certificate lightbox -->
+<div class="modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificate">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="lbTitle"></h3><a class="btn btn-primary btn-sm" id="lbPdf" href="#" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a><button class="icon-btn" data-close aria-label="Close"><i class="fas fa-xmark"></i></button></div>
+    <div class="modal-body"><div class="lb-stage" id="lbStage"></div></div>
+    <div class="lb-nav">
+      <button class="btn btn-ghost btn-sm" id="lbPrev"><i class="fas fa-arrow-left"></i> Prev</button>
+      <div class="meta" id="lbMeta"></div>
+      <button class="btn btn-ghost btn-sm" id="lbNext">Next <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
